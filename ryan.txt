@@ -1,3 +1,9 @@
 nome: ryan mello oliveira da silva 
 rgm: 11252101933 
 curso: ADS
+
+Olá 
+
+Sou um entusiasta de tecnologia e programação, sempre em busca de aprender e evoluir como desenvolvedor. Utilizo este GitHub para compartilhar projetos, estudos e experimentos enquanto desenvolvo minhas habilidades em software.
+
+Acredito no aprendizado contínuo, na prática através de projetos e no compartilhamento de conhecimento.
